@@ -12,7 +12,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -33,7 +33,7 @@
 
 ---
 
-## 🧩 Algorithm Practice
+## Algorithm Practice
 
 <div align="center">
 
